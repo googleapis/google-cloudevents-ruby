@@ -1,5 +1,11 @@
 # Changelog
 
+### 1.7.0 (2026-12-24)
+
+#### Features
+
+* Automated update of event classes ([#139](https://github.com/googleapis/google-cloudevents-ruby/issues/139)) 
+
 ### 1.6.0 (2026-11-10)
 
 #### Features
